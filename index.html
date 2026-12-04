@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kobel · Info für Tester</title>
+<meta name="description" content="Infos für die Tester-Runde von Kobel: Testflight-Link, aktuelle Version und was wir uns von dir wünschen.">
+<style>
+  /* Farben wie in der App (tailwind.config.js): Papier, Karte, Tinte, Linie.
+     Die App ist bewusst schwarz-weiß; Akzent ist Schwarz bzw. Hellgrau. */
+  :root {
+    --bg: #F5F4F1;
+    --card: #FFFFFF;
+    --text: #1A1A1A;
+    --muted: #8A8A8E;
+    --akzent: #111111;
+    --akzent-ink: #FFFFFF;
+    --akzent-hell: #EFEEEA;
+    --linie: #E8E6E1;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0B0B0C;
+      --card: #1C1C1E;
+      --text: #F2F2F2;
+      --muted: #9B9BA1;
+      --akzent: #F2F2F2;
+      --akzent-ink: #111111;
+      --akzent-hell: #2C2C2E;
+      --linie: #2C2C2E;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0B0B0C;
+    --card: #1C1C1E;
+    --text: #F2F2F2;
+    --muted: #9B9BA1;
+    --akzent: #F2F2F2;
+    --akzent-ink: #111111;
+    --akzent-hell: #2C2C2E;
+    --linie: #2C2C2E;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 16px 64px;
+  }
+  header { text-align: center; margin-bottom: 28px; }
+  .kicker {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 10px; }
+  .lead { color: var(--muted); margin: 0; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--linie);
+    border-radius: var(--radius);
+    padding: 22px 22px 20px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  .hinweis {
+    background: var(--akzent-hell);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin: 12px 0 0;
+  }
+  .knopf {
+    display: inline-block;
+    background: var(--akzent);
+    color: var(--akzent-ink);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 999px;
+    margin-top: 6px;
+  }
+  .knopf:hover { filter: brightness(1.08); }
+  .meta { color: var(--muted); font-size: 15px; margin-top: 10px; }
+  .link-zeile {
+    word-break: break-all;
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .unterschrift { margin-top: 28px; text-align: center; color: var(--muted); }
+  @media (min-width: 560px) {
+    h1 { font-size: 36px; }
+    section { padding: 26px 28px 24px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <span class="kicker">Tester-Runde</span>
+    <h1>Schön, dass du dabei bist</h1>
+    <p class="lead">Infos zur App, zur aktuellen Version und dazu, was wir uns von dir wünschen.</p>
+  </header>
+
+  <section>
+    <h2>Herzlich willkommen</h2>
+    <p>Vielen Dank für dein Interesse an unserer App! Wir, das sind Maike und Patrick, freuen uns sehr darüber.</p>
+    <p>Was als kleines Freizeitprojekt begann, soll vielleicht einmal eine App für den App Store werden. Danke, dass du uns dabei begleitest.</p>
+  </section>
+
+  <section>
+    <h2>Vorab: Alles kann, nichts muss</h2>
+    <p>Bitte fühl dich nicht verpflichtet, alles durchzuklicken oder zu allem Feedback zu geben.</p>
+    <p>Wir haben die App für uns selbst gebaut und dann erweitert. Es gibt zum Beispiel einen Bereich für Haustiere, obwohl wir selbst keine haben. Manche Bereiche haben wir deshalb seltener gesehen als andere. Gleiches gilt für dich: Es wird nicht alles relevant sein.</p>
+  </section>
+
+  <section>
+    <h2>Dein Feedback</h2>
+    <p>Es gibt kein schlechtes Feedback. Wenn du denkst „Die Seite sieht Mist aus“, dann ist das so, und das möchten wir hören.</p>
+    <p>Hilfreich ist es, wenn du etwas genauer wirst. „Der Knopf sieht komisch aus“ oder „Mit diesem Hintergrund komme ich nicht klar“ bringt uns weiter als ein allgemeines Urteil.</p>
+    <p class="hinweis">Feedback gibst du direkt in der TestFlight-App. Du kannst uns aber auch jederzeit persönlich ansprechen.</p>
+  </section>
+
+  <section>
+    <h2>Was uns besonders interessiert</h2>
+    <p>Alles davon ist freiwillig. Wenn dir nur ein Punkt auffällt, ist das schon wertvoll.</p>
+    <ul>
+      <li><strong>Was gefällt dir?</strong> Und welche Bereiche willst du nutzen?</li>
+      <li><strong>Fehlt dir etwas?</strong> Gibt es einen Bereich, den du vermisst?</li>
+      <li><strong>Onboarding:</strong> War es zu lang? Hat dir etwas gefehlt?</li>
+      <li><strong>Info-Texte:</strong> Wird genug erklärt, oder zu viel?</li>
+      <li><strong>Navigation:</strong> Findest du dich schnell zurecht?</li>
+      <li><strong>Daten übernehmen:</strong> Wie leicht war es, deine bisherigen Daten zu übertragen (Putzplan, Listen, gemeinsame Infos, Finanzübersicht, ...)? Gibt es Stellen, an denen du dir einen Import gewünscht hättest?</li>
+    </ul>
+    <p class="hinweis">Du testest die iOS-Version, die auf iPhone und iPad läuft. Nutze gern ein Gerät deiner Wahl oder beide.</p>
+  </section>
+
+  <section>
+    <h2>Sprache</h2>
+    <p>Wir haben die App meist auf Deutsch genutzt. Wenn du eine andere Sprache als Muttersprache hast, freuen wir uns besonders über deine Rückmeldung zur Wortwahl: Passt sie, oder sollte etwas anders formuliert werden? Ebenfalls wurde der Rezept-Importer bislang nur mit deutschen Rezepten gefüttert. </p>
+  </section>
+
+  <section id>
+    <h2>Die aktuelle Testrunde</h2>
+    <p>Wir halten die Testrunde zurzeit absichtlich noch etwas kleiner. Grund hierfür ist, dass die Zustellung der E-Mail-Codes begrenzt ist. Daher könnten nicht 10 Personen gleichzeitig eingeladen werden.</p>
+    <p>Wir freuen uns, wenn dir die App gefällt. Solltest du sie mit weiteren Personen teilen wollen, dann sprich uns bitte vorher darauf an, damit wir die Kapazitäten prüfen können.</p>
+  </section>
+  
+  <section id="testen">
+    <h2>Die aktuelle Version</h2>
+    <p>Du kannst die aktuelle Version über TestFlight installieren:</p>
+    <a class="knopf" id="link-knopf" href="#" target="_blank" rel="noopener">Zu TestFlight</a>
+    <p class="link-zeile" id="link-text"></p>
+    <p class="meta">Version <strong id="version"></strong></p>
+  </section>
+  
+  <section>
+    <h2>Aktuelle Wünsche</h2>
+    <p>Das sind die Funktionen, an denen wir gerade arbeiten oder die oft genannt wurden:</p>
+    <ul id="wuensche"></ul>
+  </section>
+
+  <p class="unterschrift">Danke, dass du dabei bist.<br>Maike &amp; Patrick</p>
+
+</main>
+
+<script>
+  /* ------------------------------------------------------------------
+     Hier stehen die Werte, die sich ändern. Nur diesen Block anfassen.
+     - testflight: der öffentliche TestFlight-Link
+     - version:    Version aus app.json (aktuell 0.6.1)
+     - wuensche:   Feature-Wünsche, eine Zeile je Eintrag
+     ------------------------------------------------------------------ */
+  const STAND = {
+    testflight: "https://testflight.apple.com/join/DEIN_CODE",
+    version: "0.6.1",
+    wuensche: [
+      "Momentan keine",
+      
+    ]
+  };
+
+  document.getElementById("link-knopf").href = STAND.testflight;
+  document.getElementById("link-text").textContent = STAND.testflight;
+  document.getElementById("version").textContent = STAND.version;
+  const liste = document.getElementById("wuensche");
+  STAND.wuensche.forEach(function (w) {
+    const li = document.createElement("li");
+    li.textContent = w;
+    liste.appendChild(li);
+  });
+</script>
+</body>
+</html>
