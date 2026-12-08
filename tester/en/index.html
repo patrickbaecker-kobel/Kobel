@@ -3,211 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kobel · Info for testers</title>
-<meta name="description" content="Information for the Kobel tester round: TestFlight link, current version and what we would like to hear from you.">
-<style>
-  /* Farben wie in der App (tailwind.config.js): Papier, Karte, Tinte, Linie.
-     Die App ist bewusst schwarz-weiß; Akzent ist Schwarz bzw. Hellgrau. */
-  :root {
-    --bg: #F5F4F1;
-    --card: #FFFFFF;
-    --text: #1A1A1A;
-    --muted: #8A8A8E;
-    --akzent: #111111;
-    --akzent-ink: #FFFFFF;
-    --akzent-hell: #EFEEEA;
-    --linie: #E8E6E1;
-    --radius: 14px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #0B0B0C;
-      --card: #1C1C1E;
-      --text: #F2F2F2;
-      --muted: #9B9BA1;
-      --akzent: #F2F2F2;
-      --akzent-ink: #111111;
-      --akzent-hell: #2C2C2E;
-      --linie: #2C2C2E;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #0B0B0C;
-    --card: #1C1C1E;
-    --text: #F2F2F2;
-    --muted: #9B9BA1;
-    --akzent: #F2F2F2;
-    --akzent-ink: #111111;
-    --akzent-hell: #2C2C2E;
-    --linie: #2C2C2E;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    -webkit-text-size-adjust: 100%;
-  }
-  main {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 40px 16px 64px;
-  }
-  header { text-align: center; margin-bottom: 28px; }
-  .kicker {
-    display: inline-block;
-    font-size: 13px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    font-weight: 600;
-    margin-bottom: 8px;
-  }
-  .sprache { font-size: 14px; color: var(--muted); margin: 10px 0 0; }
-  .sprache a { color: var(--muted); }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 10px; }
-  .lead { color: var(--muted); margin: 0; }
-  section {
-    background: var(--card);
-    border: 1px solid var(--linie);
-    border-radius: var(--radius);
-    padding: 22px 22px 20px;
-    margin-bottom: 16px;
-  }
-  h2 { font-size: 20px; margin: 0 0 10px; }
-  p { margin: 0 0 12px; }
-  p:last-child { margin-bottom: 0; }
-  ul { padding-left: 20px; margin: 0; }
-  li { margin: 6px 0; }
-  .hinweis {
-    background: var(--akzent-hell);
-    border-radius: 10px;
-    padding: 12px 14px;
-    margin: 12px 0 0;
-  }
-  .knopf {
-    display: inline-block;
-    background: var(--akzent);
-    color: var(--akzent-ink);
-    text-decoration: none;
-    font-weight: 600;
-    padding: 12px 20px;
-    border-radius: 999px;
-    margin-top: 6px;
-  }
-  .knopf:hover { filter: brightness(1.08); }
-  .meta { color: var(--muted); font-size: 15px; margin-top: 10px; }
-  .link-zeile {
-    word-break: break-all;
-    font-size: 14px;
-    color: var(--muted);
-    margin-top: 10px;
-  }
-  .unterschrift { margin-top: 28px; text-align: center; color: var(--muted); }
-  @media (min-width: 560px) {
-    h1 { font-size: 36px; }
-    section { padding: 26px 28px 24px; }
-  }
-</style>
+<title>Kobel · Your household in one place</title>
+<meta name="description" content="Kobel is the app for a shared household. Now in beta via TestFlight.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../stil.css">
 </head>
 <body>
-<main>
+<div class="kopf"><div class="breit">
+<a class="marke" href="index.html"><img src="../img/icon.png" alt="">Kobel</a>
+<nav class="reiter"><a href="index.html" aria-current="page">The app</a><a href="join.html">Test &amp; news</a></nav>
+<a class="sprache" href="../index.html" hreflang="de">DE</a>
+</div></div>
+<main class="breit">
 
-  <header>
-    <span class="kicker">Tester round</span>
-    <h1>Glad you're here</h1>
-    <p class="lead">Information about the app, the current version and what we would like to hear from you.</p>
-    <p class="sprache"><a href="../">Deutsch</a> · English</p>
-  </header>
+<div class="held">
+  <div>
+    <span class="plakette">Beta for iPhone and iPad · Android to follow</span>
+    <h1>Your household in one place</h1>
+    <p class="leise">Who does what, what are we eating, what do we need to buy and what does it all cost? Kobel keeps that together for everyone at home.</p>
+    <div class="knoepfe"><a class="knopf" href="https://testflight.apple.com/join/yWNwnssy">Try it with TestFlight</a><a class="knopf hell" href="join.html">How testing works</a></div>
+    <p class="leise klein">Version 0.6.1 · iOS 16 or later · German and English</p>
+  </div>
+  <div class="paar"><div class="handy"><img src="../img/uebersicht.jpg" alt="Dashboard with tasks for today, tomorrow and the week" width="598" height="1300"></div><div class="handy"><img src="../img/essensplan.jpg" alt="Meal plan with breakfast, lunch and dinner" width="598" height="1300"></div></div>
+</div>
 
-  <section>
-    <h2>Welcome</h2>
-    <p>Thank you for your interest in our app! We, Maike and Patrick, are very happy about it.</p>
-    <p>What started as a small hobby project may one day become an app on the App Store. Thank you for coming along on the journey with us.</p>
-  </section>
+<section>
+  <span class="auge">What makes Kobel different</span>
+  <h2>The parts work together</h2>
+  <p class="leise schmal">What you enter once shows up again where you need it. A planned meal fills the shopping list. A contract counts towards your budget with what it costs.</p>
+  <div class="funktion" style="--f:var(--orange)">
+<div class="text"><span class="marker">Food &amp; shopping</span><h2>From recipe to shopping trolley</h2><p class="leise">Plan the week and add the missing ingredients to your shopping list with one tap.</p><ul class="haken"><li>Write recipes yourself, import them from a link or take a photo</li><li>Quantities follow the number of people eating</li><li>Pantry with expiry dates and barcode scanning</li></ul><ol class="kette"><li>Recipe</li><li>Meal plan</li><li>Shopping list</li></ol></div>
+<div class="paar"><div class="handy"><img src="../img/rezept.jpg" alt="Recipe with buttons for the meal plan and the shopping list" width="598" height="1300" loading="lazy"></div><div class="handy"><img src="../img/zutaten.jpg" alt="Ingredients of planned meals, ready for the shopping list" width="598" height="1300" loading="lazy"></div></div></div>
+  <div class="funktion um" style="--f:var(--blau)">
+<div class="text"><span class="marker">Contracts &amp; accounts</span><h2>Know what is left at the end of the month</h2><p class="leise">Contracts and recurring payments feed into your accounts, with a forecast and budgets.</p><ul class="haken"><li>Contributions to the joint account: Kobel works out the split (by income, or so everyone has the same left over), or you set it yourselves, say 50/50</li><li>A reminder before the notice period ends</li><li>Import bank statements (CSV, CAMT, MT940); the file stays on your device</li></ul><ol class="kette"><li>Contract</li><li>Payment</li><li>Preview</li></ol></div>
+<div class="paar"><div class="handy"><img src="../img/vertraege.jpg" alt="Contracts by category with monthly costs" width="598" height="1300" loading="lazy"></div><div class="handy"><img src="../img/konten.jpg" alt="Joint account with forecast and budgets" width="598" height="1300" loading="lazy"></div></div></div>
+  <div class="funktion" style="--f:var(--pink)">
+<div class="text"><span class="marker">Shared expenses</span><h2>Holiday, night in, present: who owes whom?</h2><p class="leise">Split expenses with people outside your household too. Kobel works out who is still owed money.</p><ul class="haken"><li>Split equally, by percentage or by amount</li><li>The others do not need the app</li><li>Settle up at the end</li></ul></div>
+<div class="paar"><div class="handy"><img src="../img/kosten.jpg" alt="Shared expenses: who is still owed money" width="598" height="1300" loading="lazy"></div></div></div>
+  <p class="leise klein">The screenshots show the German version.</p>
+</section>
 
-  <section>
-    <h2>First of all: anything is allowed, nothing is required</h2>
-    <p>Please don't feel obliged to click through everything or to give feedback on everything.</p>
-    <p>We built the app for ourselves first and then expanded it. There is a section for pets, for example, even though neither of us has any. That means some areas we have seen far less often than others. The same goes for you: not everything will be relevant to you.</p>
-  </section>
+<section>
+  <span class="auge">Automations</span>
+  <h2>Kobel thinks ahead</h2>
+  <p class="leise schmal">Some things nobody has to enter by hand any more.</p>
+  <div class="karte aufschub">
+    <span class="marker">Anti-procrastination</span>
+    <h3>For everything you will do “some day”</h3>
+    <p>Tasks without a date tend to sit there for ever. If nothing at all is coming up in the next few days, Kobel gives one of them a random date. So clearing out the wardrobe gets its turn too, without everything piling up at once.</p>
+    <p class="leise klein">You switch it on in Settings and choose the time span and which weekdays stay free.</p>
+  </div>
+  <div class="raster"><div class="karte"><h3>Shopping</h3><p class="leise klein">When something is on the shopping list, Kobel creates a shopping task.</p></div><div class="karte"><h3>Defrosting</h3><p class="leise klein">Plan something from the freezer and Kobel asks whether a task should remind you to defrost it the day before.</p></div><div class="karte"><h3>Packing</h3><p class="leise klein">Before a booked trip a packing task appears by itself.</p></div><div class="karte"><h3>Taking turns</h3><p class="leise klein">If you like, chores move on to the next person each time they are ticked.</p></div><div class="karte"><h3>Payments</h3><p class="leise klein">Rent, electricity and so on can book themselves on the due date.</p></div><div class="karte"><h3>Week plan</h3><p class="leise klein">If something this week has nobody assigned, a task points it out.</p></div></div>
+</section>
 
-  <section>
-    <h2>Your feedback</h2>
-    <p>There is no such thing as bad feedback. If you think "This page looks terrible", then that's how it is, and that is exactly what we want to hear.</p>
-    <p>It helps if you can be more specific. "This button looks strange" or "I can't get on with this background" gets us further than a general verdict.</p>
-    <p class="hinweis">Please send feedback directly in the TestFlight app. You are also welcome to talk to us personally at any time.</p>
-  </section>
+<section>
+  <span class="auge">Also in Kobel</span>
+  <h2>For everything else in daily life</h2>
+  <div class="raster"><div class="karte"><h3>Tasks &amp; chores</h3><p class="leise klein">Who is responsible, repeats, a cleaning plan by room.</p></div><div class="karte"><h3>Calendar</h3><p class="leise klein">Events, calendar subscriptions and import from your iPhone.</p></div><div class="karte"><h3>Dashboard &amp; widgets</h3><p class="leise klein">What is due today and tomorrow, also on your Home Screen.</p></div><div class="karte"><h3>Trips &amp; visits</h3><p class="leise klein">Packing lists, tasks, guest list and checklists.</p></div><div class="karte"><h3>Home &amp; belongings</h3><p class="leise klein">Equipment with receipts, vehicles, storage, bin days, emergency sheet.</p></div><div class="karte"><h3>Everyday life</h3><p class="leise klein">Health, pets, plants, notes, passwords, contacts.</p></div></div>
+</section>
 
-  <section>
-    <h2>What we are especially interested in</h2>
-    <p>Everything here is optional. If only one point stands out to you, that is already valuable.</p>
-    <ul>
-      <li><strong>What do you like?</strong> And which areas do you want to use?</li>
-      <li><strong>Is anything missing?</strong> Is there an area you miss?</li>
-      <li><strong>Onboarding:</strong> Was it too long? Did you miss anything?</li>
-      <li><strong>Info texts:</strong> Is enough explained, or too much?</li>
-      <li><strong>Navigation:</strong> Can you find your way around quickly?</li>
-      <li><strong>Transferring data:</strong> How easy was it to move your existing data over (chore plan, lists, shared information, financial overview, ...)? Were there places where you wished for an importer?</li>
-    </ul>
-    <p class="hinweis">You are testing the iOS version, which runs on iPhone and iPad. Feel free to use whichever device you like, or both.</p>
-  </section>
+<section class="schmal">
+  <h2>Good to know</h2>
+  <div class="karte">
+    <ul class="haken"><li>You sign in with a code sent by e-mail. No password needed.</li><li>You create a household or join one with a code. Everyone sees the same state.</li><li>Kobel shows no ads and does not track you.</li><li>Especially sensitive details such as passwords and ID documents are stored encrypted.</li><li>You can delete your account yourself in Settings.</li></ul>
+  </div>
+  <div class="karte" style="margin-top:16px">
+    <h3>Kobel Pro</h3>
+    <p>During testing everything is free, Pro included. There is nothing you need to do.</p>
+    <p class="leise klein">If Kobel reaches the App Store, some features will be part of a subscription (monthly or yearly) to cover running costs. Which ones is not decided yet.</p>
+  </div>
+  <p class="hinweis"><strong>Kobel is still a test version.</strong> Things can break. Keep anything important somewhere else as well.</p>
+</section>
 
-  <section>
-    <h2>Language</h2>
-    <p>We have mostly used the app in German. If English is your native language, we would be especially glad to hear your feedback on the wording: does it fit, or should something be phrased differently? The recipe importer so far has also only been fed German recipes.</p>
-  </section>
-
-  <section>
-    <h2>The current test round</h2>
-    <p>For now we are deliberately keeping the test round a little smaller. The reason is that sending out the e-mail codes is limited, so we cannot invite 10 people at the same time.</p>
-    <p>We are glad if you like the app. If you would like to share it with other people, please talk to us about it beforehand so we can check our capacity.</p>
-  </section>
-
-  <section id="testen">
-    <h2>The current version</h2>
-    <p>You can install the current version via TestFlight:</p>
-    <a class="knopf" id="link-knopf" href="#" target="_blank" rel="noopener">Open TestFlight</a>
-    <p class="link-zeile" id="link-text"></p>
-    <p class="meta">Version <strong id="version"></strong></p>
-  </section>
-
-  <section>
-    <h2>Current wishes</h2>
-    <p>These are the features we are currently working on or that were mentioned often:</p>
-    <ul id="wuensche"></ul>
-  </section>
-
-  <p class="unterschrift">Thank you for being part of it.<br>Maike &amp; Patrick</p>
+<section class="schmal">
+  <div class="karte gruss"><svg viewBox="0 0 200 200" aria-hidden="true"><g stroke="#3A2216" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#B85E32" d="M104 166C80 178 50 174 38 158Q22 154 26 140Q14 128 22 116Q12 102 22 90Q12 76 24 64Q18 46 34 36Q38 18 56 16Q72 6 86 18Q98 26 92 42C88 54 74 58 66 52C58 46 62 36 70 36C76 36 78 44 72 46C84 56 88 72 86 90C84 112 86 138 104 156Z"/>
+<ellipse cx="100" cy="176" rx="14" ry="7" fill="#C96B3C"/><ellipse cx="138" cy="176" rx="14" ry="7" fill="#C96B3C"/>
+<path fill="#C96B3C" d="M112 100C140 100 150 124 148 148C146 168 132 178 118 178C100 178 86 168 86 146C86 122 92 100 112 100Z"/>
+<path fill="#FBEBD3" stroke="none" d="M117 118C132 118 138 134 136 150C134 164 126 170 117 170C106 170 100 162 100 148C100 132 104 118 117 118Z"/>
+<path fill="#C96B3C" d="M92 62C84 48 84 32 90 18L93 26L96 16L99 27C104 34 108 44 108 54Z"/><path fill="#C96B3C" d="M148 62C156 48 156 32 150 18L147 26L144 16L141 27C136 34 132 44 132 54Z"/>
+<path fill="#C96B3C" d="M120 46C146 46 162 62 160 84L166 88L159 92L164 98L156 100C150 112 136 118 120 118C104 118 90 112 84 100L76 98L81 92L74 88L80 84C78 62 94 46 120 46Z"/>
+<path fill="#FBEBD3" stroke="none" d="M120 84C134 84 146 92 146 102C146 112 134 116 120 116C106 116 94 112 94 102C94 92 106 84 120 84Z"/>
+<path fill="none" d="M98 80Q106 70 114 80M126 80Q134 70 142 80"/>
+<path fill="#3A2216" d="M114 92C114 89 126 89 126 92C126 96 122 98 120 98C118 98 114 96 114 92Z"/>
+<path fill="#7A3A1C" d="M108 101C110 112 130 112 132 101C126 104 114 104 108 101Z"/><rect x="116.5" y="101.5" width="7" height="5" rx="1" fill="#FFF" stroke-width="1.6"/>
+<path fill="none" stroke-width="13" d="M96 120C80 118 70 108 66 94M140 120C156 118 166 108 170 94"/><path fill="none" stroke="#C96B3C" stroke-width="7" d="M96 120C80 118 70 108 66 94M140 120C156 118 166 108 170 94"/>
+</g></svg><div>
+    <h2>Hi, we are Maike and Patrick</h2>
+    <p>What started as a small spare-time project might one day become an app in the App Store. We built Kobel for ourselves and then kept adding to it. Nice of you to stop by.</p>
+  </div></div>
+  <div class="knoepfe"><a class="knopf" href="https://testflight.apple.com/join/yWNwnssy">Try it with TestFlight</a></div>
+</section>
 
 </main>
-
-<script>
-  /* ------------------------------------------------------------------
-     Hier stehen die Werte, die sich ändern. Nur diesen Block anfassen.
-     Dieselben Werte stehen auch in ../index.html – bei Änderungen beide anpassen.
-     - testflight: der öffentliche TestFlight-Link
-     - version:    Version aus app.json (aktuell 0.6.1)
-     - wuensche:   Feature-Wünsche, eine Zeile je Eintrag
-     ------------------------------------------------------------------ */
-  const STAND = {
-    testflight: "https://testflight.apple.com/join/yWNwnssy",
-    version: "0.6.1",
-    wuensche: [
-      "Currently none",
-    ]
-  };
-
-  document.getElementById("link-knopf").href = STAND.testflight;
-  document.getElementById("link-text").textContent = STAND.testflight;
-  document.getElementById("version").textContent = STAND.version;
-  const liste = document.getElementById("wuensche");
-  STAND.wuensche.forEach(function (w) {
-    const li = document.createElement("li");
-    li.textContent = w;
-    liste.appendChild(li);
-  });
-</script>
+<footer><div class="breit"><a href="../../en/privacy.html">Privacy</a><a href="../../en/terms.html">Terms</a><a href="../../en/legal-notice.html">Legal notice</a><a href="mailto:Info-KobelApp@pm.me">Info-KobelApp@pm.me</a></div></footer>
 </body>
 </html>

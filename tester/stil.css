@@ -1,0 +1,70 @@
+:root{--bg:#F5F4F1;--card:#FFF;--text:#1A1A1A;--muted:#6E6E73;--linie:#E8E6E1;--akzent:#111;--akzent-ink:#FFF;
+--rost:#B85E32;--blau:#2563EB;--gruen:#1E9E6B;--pink:#C026D3;--orange:#C2710C;--rahmen:#1A1A1A}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0B0C;--card:#1C1C1E;--text:#F2F2F2;--muted:#A1A1A8;--linie:#2C2C2E;
+--akzent:#F2F2F2;--akzent-ink:#111;--rost:#E39A68;--blau:#7AA2FF;--gruen:#4CC795;--pink:#E276F0;--orange:#F0A94A;--rahmen:#3A3A3C}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.breit{max-width:1000px;margin:0 auto;padding:0 18px}
+.schmal{max-width:680px}
+section.schmal{margin-left:auto;margin-right:auto}
+.kopf{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linie)}
+.kopf .breit{display:flex;align-items:center;gap:10px;min-height:62px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.marke{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;text-decoration:none;margin-right:auto}
+.marke img{width:34px;height:34px;border-radius:9px}
+.reiter{display:flex;background:var(--card);border:1px solid var(--linie);border-radius:999px;padding:3px}
+.reiter a{text-decoration:none;font-size:15px;font-weight:600;padding:6px 13px;border-radius:999px;color:var(--muted);white-space:nowrap}
+.reiter a[aria-current]{background:var(--akzent);color:var(--akzent-ink)}
+.sprache{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:clamp(24px,3.6vw,32px);line-height:1.2;letter-spacing:-.01em;margin:0 0 10px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 12px}
+.leise{color:var(--muted)}
+.klein{font-size:15px}
+.auge{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.plakette{display:inline-block;font-size:16px;font-weight:700;line-height:1.35;color:var(--rost);background:color-mix(in srgb,var(--rost) 14%,transparent);padding:8px 16px;border-radius:18px;margin-bottom:16px}
+.knopf{display:inline-block;background:var(--akzent);color:var(--akzent-ink);text-decoration:none;font-weight:600;padding:13px 24px;border-radius:999px}
+.knopf.hell{background:var(--card);color:var(--text);border:1px solid var(--linie)}
+.knoepfe{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 10px}
+section{padding:44px 0 0}
+.karte{background:var(--card);border:1px solid var(--linie);border-radius:22px;padding:22px}
+.karte p:last-child,.karte ul:last-child{margin-bottom:0}
+.held{display:grid;gap:30px;padding-top:36px;align-items:center}
+.handy{border:7px solid var(--rahmen);border-radius:42px;overflow:hidden;background:#F5F4F1;box-shadow:0 18px 40px rgba(0,0,0,.14);width:100%;max-width:270px;margin:0 auto}
+.paar{display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.paar .handy{max-width:250px;min-width:0}
+.paar .handy:nth-child(2){margin-top:34px}
+.funktion{display:grid;gap:26px;background:var(--card);border:1px solid var(--linie);border-radius:28px;padding:26px 18px;margin-top:18px}
+.funktion .handy{box-shadow:0 10px 26px rgba(0,0,0,.12)}
+.marker{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;color:var(--f);background:color-mix(in srgb,var(--f) 13%,transparent);margin-bottom:10px}
+.kette{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0 0;padding:0;list-style:none}
+.kette li{font-size:14px;font-weight:600;border:1px solid var(--linie);border-radius:999px;padding:5px 12px}
+.kette li+li::before{content:"→";margin-right:9px;color:var(--muted)}
+.aufschub{--f:var(--gruen);margin-top:18px;border:2px solid color-mix(in srgb,var(--gruen) 45%,transparent)}
+.haken{list-style:none;padding:0;margin:14px 0 0}
+.haken li{position:relative;padding-left:24px;margin:8px 0}
+.haken li::before{content:"✓";position:absolute;left:0;color:var(--f,var(--gruen));font-weight:700}
+.raster{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
+.raster .karte h3{font-size:17px}
+.zahl{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;background:var(--akzent);color:var(--akzent-ink);font-weight:700;margin-bottom:12px}
+.liste{list-style:none;margin:14px 0 0;padding:0;background:var(--card);border:1px solid var(--linie);border-radius:22px;overflow:hidden}
+.liste li{padding:15px 20px;border-top:1px solid var(--linie)}
+.liste li:first-child{border-top:0}
+.liste strong{display:block}
+.vorher{color:var(--muted);display:block}
+.hinweis{background:color-mix(in srgb,var(--rost) 10%,var(--card));border-radius:18px;padding:16px 20px;margin-top:16px}
+.gruss{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.gruss svg{width:108px;height:108px;flex:none}
+.gruss div{flex:1;min-width:220px}
+footer{margin-top:56px;border-top:1px solid var(--linie);padding:24px 0 40px;font-size:14px;color:var(--muted)}
+footer .breit{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer a{white-space:nowrap}
+@media (min-width:780px){
+  .held{grid-template-columns:1.1fr 1fr}
+  .funktion{grid-template-columns:1fr 1.05fr;align-items:center;padding:40px}
+  .funktion.um>.text{order:2}
+}
+@media (max-width:430px){.breit{padding:0 14px}.kopf .breit{gap:8px}.marke{font-size:17px;gap:7px}.marke img{width:30px;height:30px}.reiter a{font-size:13px;padding:6px 10px}.paar{gap:10px}.paar .handy{border-width:5px;border-radius:30px}}
