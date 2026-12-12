@@ -55,6 +55,13 @@ section{padding:44px 0 0}
 .liste li:first-child{border-top:0}
 .liste strong{display:block}
 .vorher{color:var(--muted);display:block}
+.hervor{border:2px solid color-mix(in srgb,var(--rost) 55%,transparent);background:color-mix(in srgb,var(--rost) 6%,var(--card));border-radius:28px;padding:24px 20px;margin-top:6px}
+.hervor .liste{background:var(--card)}
+.hervor h2{margin-top:4px}
+.neu-marke{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--akzent-ink);background:var(--rost);padding:4px 12px;border-radius:999px}
+.neu-link{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;text-decoration:none;color:var(--rost);margin-top:4px}
+.neu-link span{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--akzent-ink);background:var(--rost);padding:2px 9px;border-radius:999px}
+.frueher{margin-top:40px}
 .hinweis{background:color-mix(in srgb,var(--rost) 10%,var(--card));border-radius:18px;padding:16px 20px;margin-top:16px}
 .gruss{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .gruss svg{width:108px;height:108px;flex:none}
