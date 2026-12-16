@@ -67,6 +67,18 @@ section{padding:44px 0 0}
 .fokus .karte.gross{grid-column:1/-1;padding:24px}
 .fokus h3{font-size:19px}
 .fokus .haken{margin-top:10px}
+.logo{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:8px;flex:none}
+.knopf.mit-logo{display:inline-flex;align-items:center}
+.knopf.mit-logo .logo{margin-right:9px}
+details.weg{margin-top:14px;background:var(--card);border:1px solid var(--linie);border-radius:22px}
+details.weg>summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;font-size:19px;display:flex;gap:12px;align-items:center}
+details.weg>summary::-webkit-details-marker{display:none}
+details.weg>summary .logo{width:26px;height:26px;margin:0}
+details.weg>summary small{font-weight:600;color:var(--muted);font-size:14px;display:block}
+details.weg>summary::after{content:"+";margin-left:auto;font-size:24px;line-height:1;color:var(--muted)}
+details.weg[open]>summary::after{content:"–"}
+details.weg>.innen{padding:0 22px 22px}
+details.weg h3.teil{font-size:17px;margin:26px 0 8px}
 details.alle{margin-top:14px;background:var(--card);border:1px solid var(--linie);border-radius:22px}
 details.alle>summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;display:flex;gap:10px;align-items:center}
 details.alle>summary::-webkit-details-marker{display:none}
