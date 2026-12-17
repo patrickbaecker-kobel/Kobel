@@ -79,6 +79,7 @@ details.weg>summary::after{content:"+";margin-left:auto;font-size:24px;line-heig
 details.weg[open]>summary::after{content:"–"}
 details.weg>.innen{padding:0 22px 22px}
 details.weg h3.teil{font-size:17px;margin:26px 0 8px}
+section>h3.teil{font-size:17px;margin:28px 0 0}
 details.alle{margin-top:14px;background:var(--card);border:1px solid var(--linie);border-radius:22px}
 details.alle>summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;display:flex;gap:10px;align-items:center}
 details.alle>summary::-webkit-details-marker{display:none}
