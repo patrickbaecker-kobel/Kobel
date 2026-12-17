@@ -27,7 +27,7 @@
   <h2>Install Kobel</h2>
   <p class="leise schmal">Choose your device. You only see the way you need.</p>
   
-<details class="weg" id="install">
+<details class="weg" id="iphone">
   <summary><svg class="logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>iPhone and iPad<small>Through TestFlight</small></span></summary>
   <div class="innen">
     <p class="leise">TestFlight is Apple's free app for test versions. You use it to install apps that are not in the App Store yet.</p>
@@ -71,7 +71,7 @@
   <span class="neu-marke">New</span>
   <h2>Coming in version 0.6.4</h2>
   <p class="leise">As of: 17 December 2026. You will get these changes automatically with the next update, as soon as it is available via TestFlight. New versions come out about once a week.</p>
-  <div class="fokus"><div class="karte gross" style="--f:var(--rost)"><h3>A new look for detail pages</h3><p class="leise klein">Almost every entry now opens as a view first: a header card, then only what you entered. Change it with “Edit” at the top right, save with “Save”. Only “Delete” is left at the bottom.</p><ul class="haken"><li>Tasks, events, vouchers, chores, transactions and private entries</li><li>Equipment, vehicles, pets, plants and supplies</li><li>Restaurants, entertainment, IDs, passwords, medicines, plans, projects and orders</li><li>“When”, the important flag and the date and time rows look the same everywhere</li></ul></div><div class="karte" style="--f:var(--blau)"><h3>Mark as important</h3><p class="leise klein">Tasks, events and chores can be marked as important. On their day they sit at the top of the dashboard and carry a red flag in lists.</p></div><div class="karte" style="--f:var(--gruen)"><h3>Events everywhere</h3><p class="leise klein">Events for today, tomorrow and the week show on the dashboard and the weekly plan, and free time takes absences and trips into account.</p></div><div class="karte" style="--f:var(--pink)"><h3>Trips your way</h3><p class="leise klein">Choose per trip what belongs to it, create templates and invite other households with one button.</p></div><div class="karte" style="--f:var(--pink)"><h3>Health and care</h3><p class="leise klein">Values such as weight show a trend over time, plants can have photos, and devices, pets and plants each have their own help topic.</p></div></div><details class="alle"><summary>All fixes <small>(1)</small></summary><div class="bloecke"><div class="block"><h4>Home, belongings and contacts</h4><div class="bereich">Vehicles</div><ul><li><span class="vorher">Before: After entering the mileage, the note stayed on the dashboard until the app reloaded a few minutes later.</span> Now: The note disappears right away.</li></ul></div></div></details>
+  <details class="alle"><summary>All fixes <small>(1)</small></summary><div class="bloecke"><div class="block"><h4>Home, belongings and contacts</h4><div class="bereich">Vehicles</div><ul><li><span class="vorher">Before: After entering the mileage, the note stayed on the dashboard until the app reloaded a few minutes later.</span> Now: The note disappears right away.</li></ul></div></div></details>
 </div>
   <div class="frueher">
   <h2>New in version 0.6.3</h2>
@@ -108,6 +108,6 @@
 
 </main>
 <footer><div class="breit"><a href="../../en/privacy.html">Privacy</a><a href="../../en/terms.html">Terms</a><a href="../../en/legal-notice.html">Legal notice</a><a href="mailto:Info-KobelApp@pm.me">Info-KobelApp@pm.me</a></div></footer>
-<script>function oeffneZiel(){var h=location.hash.slice(1),e=h&&document.getElementById(h);if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView()}}addEventListener("hashchange",oeffneZiel);if(/Android/i.test(navigator.userAgent)){var a=document.getElementById("android"),i=document.querySelector("details.weg:not(#android)");if(a){a.open=true;if(i)i.open=false}}oeffneZiel()</script>
+<script>var nutzer=false;function oeffneZiel(){var h=decodeURIComponent(location.hash.slice(1)),e=h&&document.getElementById(h);if(!e||nutzer)return;if(e.tagName==="DETAILS")e.open=true;e.scrollIntoView({behavior:"instant"})}["wheel","touchstart","keydown"].forEach(function(n){addEventListener(n,function(){nutzer=true},{passive:true})});addEventListener("hashchange",function(){nutzer=false;oeffneZiel()});if(/Android/i.test(navigator.userAgent)&&!location.hash){var a=document.getElementById("android"),i=document.querySelector("details.weg:not(#android)");if(a){a.open=true;if(i)i.open=false}}oeffneZiel();addEventListener("load",function(){oeffneZiel();setTimeout(oeffneZiel,400)})</script>
 </body>
 </html>
